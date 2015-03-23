@@ -3,7 +3,7 @@
  * [VersionHistory] (also shows features and bugfixes of coming releases): 
  * [required_and_recommended_software]
  * [List_of_all_components]
- * [How_to_contribute]
+ * [HowToContribute]
  * [FAQ]
 
 # Want a demo?
