@@ -1,6 +1,6 @@
 # See the wiki for more info on ...
 
- * [VersionHistory] (also shows features and bugfixes of coming releases): 
+ * [VersionHistory] (also shows features and bugfixes of coming releases)
  * [required_and_recommended_software]
  * [List_of_all_components]
  * [HowToContribute]
