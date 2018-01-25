@@ -1,3 +1,5 @@
+moved to https://github.com/jurgendl/jhaws
+
 # See the wiki for more info on ...
 
  * [VersionHistory] (also shows features and bugfixes of coming releases)
